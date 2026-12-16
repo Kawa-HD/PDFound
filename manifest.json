@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "PDFFound",
+  "version": "1.0.0",
+  "description": "Scanne l'API REST WordPress du site visité et liste les fichiers PDF disponibles.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PDFFound - Scanner le site"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>"]
+}
